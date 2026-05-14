@@ -1,0 +1,40 @@
+.aider*
+venv/
+__pycache__/
+.env
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# script con key openai
+env_init.sh
+# compiled files:
+*.o
+*.so
+*.a
+*.exe
+# temporary files:
+*.pyc
+*.bak
+*.swp
+*~
+.*~
+*.old
+tmp*
+temp*
+.#*
+\#*
+# tex files:
+*.log
+*.dvi
+*.aux
+*.blg
+*.idx
+*.nav
+*.out
+*.toc
+*.snm
+*.vrb
+*.txt
+#Eigen folder
+Eigen/*
+eigen/*
